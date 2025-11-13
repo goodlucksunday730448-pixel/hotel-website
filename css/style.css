@@ -48,7 +48,7 @@ main h1 {
   font-size: 80px;
   color: #ffffff;
 }
-main p {
+main .good{
   font-family: "Ubuntu";
   font-style: normal;
   font-weight: 500;
@@ -81,4 +81,44 @@ main .main-section {
 }
 main .main-section .text-section {
   padding-top: 15%;
+}
+/* tools section */
+.tool{
+  z-index: 100;
+  bottom: 7.5rem;
+  position: relative;
+  background-color: #ffffff;
+  margin: 40px 40px;
+}
+.sub-tools {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 40px;
+  margin-top: 50px;
+}
+.tool h2{
+  text-align: center;
+  color: #957554;
+  
+
+font-family: 'Ubuntu';
+font-style: normal;
+font-weight: 500;
+font-size: 45px;
+line-height: 52px;
+/* identical to box height */
+
+color: #957554;
+
+mix-blend-mode: normal;
+
+
+}
+.sub-tools .one, .two, .three, .four, .five {
+  text-align: center;
+  color: #957554;
+}
+.tool img {
+  width: 30px;
+  height: 30px;
 }
